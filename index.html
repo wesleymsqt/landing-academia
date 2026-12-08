@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fênix Academia · Musculação e funcional em Hidrolândia, CE</title>
+  <meta name="description" content="A academia mais completa de Hidrolândia (CE). Musculação, funcional, Desafio Fênix e planos a partir de R$ 50. Rua 27 de Dezembro, 520." />
+  <meta name="theme-color" content="#0d0908" />
+  <link rel="canonical" href="https://wesleymsqt.github.io/landing-academia/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Fênix Academia" />
+  <meta property="og:url" content="https://wesleymsqt.github.io/landing-academia/" />
+  <meta property="og:title" content="Fênix Academia · Transforme o suor em conquistas" />
+  <meta property="og:description" content="Musculação, funcional e o Desafio Fênix na academia mais completa de Hidrolândia (CE). Planos a partir de R$ 50." />
+  <meta property="og:image" content="https://wesleymsqt.github.io/landing-academia/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Fênix feita de faíscas laranja e douradas sobre fundo preto, ao lado do logo da Fênix Academia e da frase Transforme o suor em conquistas." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Fênix Academia · Transforme o suor em conquistas" />
+  <meta name="twitter:description" content="Musculação, funcional e o Desafio Fênix na academia mais completa de Hidrolândia (CE). Planos a partir de R$ 50." />
+  <meta name="twitter:image" content="https://wesleymsqt.github.io/landing-academia/assets/og-image.jpg" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+    <symbol id="i-dumbbell" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12h10" /><rect x="3.5" y="7.5" width="3.5" height="9" rx="1" /><rect x="17" y="7.5" width="3.5" height="9" rx="1" /><path d="M2 10.5v3M22 10.5v3" /></g></symbol>
+    <symbol id="i-kettle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 9.5a3.5 3.5 0 1 1 7 0" /><path d="M7.4 9.5h9.2a6.5 6.5 0 1 1-9.2 0Z" /><path d="M9 20.5h6" /></g></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10v4.5a5 5 0 0 1-10 0Z" /><path d="M7 6H4v1.5A3.5 3.5 0 0 0 7.5 11M17 6h3v1.5a3.5 3.5 0 0 1-3.5 3.5" /><path d="M12 13.5V17M8.5 20.5h7M9.5 17h5v3.5h-5Z" /></g></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5.5l11-2V16" /><circle cx="6.5" cy="18" r="2.5" /><circle cx="17.5" cy="16" r="2.5" /><path d="M9 9.5l11-2" /></g></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 2.5c.8 3.4 4.8 5.4 4.8 10.2a4.8 4.8 0 0 1-9.6 0c0-2.3 1.2-3.6 2.2-4.6.2 1.6.9 2.6 1.9 3 0-3.2.2-6 .7-8.6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" /></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="7" r="2.6" /><circle cx="16.5" cy="8" r="2.2" /><path d="M3.5 20v-1.5A4.5 4.5 0 0 1 8 14a4.5 4.5 0 0 1 4.5 4.5V20M13.5 14.2a4 4 0 0 1 7 2.8V20" /></g></symbol>
+    <symbol id="i-coin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5" /><path d="M14.6 9.2c-.5-.9-1.5-1.4-2.7-1.4-1.6 0-2.7.8-2.7 2s1 1.7 2.8 2.1c1.8.4 2.8 1 2.8 2.2s-1.2 2.1-2.8 2.1c-1.3 0-2.4-.6-2.9-1.6M12 6.3v1.5M12 16.2v1.5" /></g></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="8.5" width="17" height="4" rx="1" /><path d="M5 12.5v8h14v-8M12 8.5v12M12 8.5S10.6 4 8.3 4a2.2 2.2 0 0 0 0 4.5M12 8.5S13.4 4 15.7 4a2.2 2.2 0 0 1 0 4.5" /></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" /><circle cx="12" cy="10" r="2.4" /></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5" /><path d="M12 7.5V12l3 2" /></g></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" /></g></symbol>
+    <symbol id="i-dm" viewBox="0 0 24 24"><path d="M21 3.5 3.5 10.2l6.6 2.6M21 3.5l-6.7 17-4.2-7.7M21 3.5 10.1 12.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z" /></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container site-header__row">
+      <a class="brand" href="#topo" aria-label="Fênix Academia, voltar ao topo">
+        <img class="brand__logo" src="assets/logo.svg" alt="" width="313" height="124" />
+      </a>
+      <nav class="site-nav" aria-label="Principal">
+        <a href="#modalidades">Modalidades</a>
+        <a href="#planos">Planos</a>
+        <a href="#comunidade">Comunidade</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#endereco">Endereço</a>
+      </nav>
+      <a class="btn btn--fire btn--sm" data-contact data-msg="Olá! Vim pelo site e quero começar a treinar na Fênix." href="#endereco"><span data-contact-label>Quero treinar</span></a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ============ HERO 3D ============ -->
+    <section class="hero" id="topo" aria-labelledby="hero-title">
+      <div class="hero__sticky">
+        <canvas id="scene" class="hero__canvas" aria-hidden="true"></canvas>
+        <div class="hero__fallback" aria-hidden="true"><img src="assets/mark.svg" alt="" /></div>
+        <div class="hero__shade" aria-hidden="true"></div>
+
+        <div class="container hero__content">
+          <p class="kicker">Academia em Hidrolândia · CE</p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="ln"><span class="ln__in">Transforme</span></span>
+            <span class="ln"><span class="ln__in">o suor em</span></span>
+            <span class="ln"><span class="ln__in hero__accent">conquistas.</span></span>
+          </h1>
+          <p class="hero__lead">Musculação, funcional e o Desafio Fênix na academia mais completa da cidade. Plano para quem treina todo dia e para quem vem três vezes na semana.</p>
+          <div class="hero__cta">
+            <a class="btn btn--fire" data-contact data-msg="Olá! Vim pelo site e quero começar a treinar na Fênix." href="#endereco"><span data-contact-label>Quero treinar</span> <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+            <a class="btn btn--ghost" href="#planos">Ver planos</a>
+          </div>
+        </div>
+
+        <div class="container hero__end" aria-hidden="true">
+          <p class="hero__end-title">Toda fênix<br />começou cinza.</p>
+          <p class="hero__end-lead">O primeiro treino é o mais difícil. Depois dele, cada série é um pouco de fogo a mais.</p>
+          <a class="btn btn--fire" data-contact data-msg="Olá! Vim pelo site e quero marcar meu primeiro treino na Fênix." href="#endereco" tabindex="-1"><span data-contact-label>Quero treinar</span> <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+        </div>
+
+        <ol class="motto" aria-hidden="true">
+          <li><span>01</span>Foque</li>
+          <li><span>02</span>Treine</li>
+          <li><span>03</span>Supere</li>
+        </ol>
+        <p class="scroll-hint" aria-hidden="true">Role para acender a fênix</p>
+      </div>
+    </section>
+
+    <!-- ============ FAIXA ============ -->
+    <div class="band" aria-hidden="true">
+      <div class="band__track">
+        <span>Foque</span><i></i><span>Treine</span><i></i><span>Supere</span><i></i>
+        <span>Foque</span><i></i><span>Treine</span><i></i><span>Supere</span><i></i>
+        <span>Foque</span><i></i><span>Treine</span><i></i><span>Supere</span><i></i>
+      </div>
+    </div>
+
+    <!-- ============ MODALIDADES ============ -->
+    <section class="section" id="modalidades" aria-labelledby="mod-title">
+      <div class="container">
+        <header class="sec-head">
+          <p class="kicker" data-reveal>Modalidades</p>
+          <h2 class="h2" id="mod-title" data-reveal>Um treino para cada<br />tipo de fogo.</h2>
+          <p class="sec-head__lead" data-reveal>Do primeiro dia na musculação ao pódio do Desafio Fênix, tudo acontece no mesmo endereço.</p>
+        </header>
+
+        <ul class="mods">
+          <li class="mod" data-reveal>
+            <svg class="mod__icon" aria-hidden="true"><use href="#i-dumbbell" /></svg>
+            <p class="mod__num">01</p>
+            <h3 class="mod__title">Musculação</h3>
+            <p class="mod__text">Sala completa de pesos livres e aparelhos para hipertrofia, força ou para quem só quer sair do sedentarismo.</p>
+          </li>
+          <li class="mod" data-reveal>
+            <svg class="mod__icon" aria-hidden="true"><use href="#i-kettle" /></svg>
+            <p class="mod__num">02</p>
+            <h3 class="mod__title">Funcional</h3>
+            <p class="mod__text">Treino em circuito com o peso do corpo, kettlebell e muita energia. Condicionamento que aparece no dia a dia.</p>
+          </li>
+          <li class="mod" data-reveal>
+            <svg class="mod__icon" aria-hidden="true"><use href="#i-trophy" /></svg>
+            <p class="mod__num">03</p>
+            <h3 class="mod__title">Desafio Fênix</h3>
+            <p class="mod__text">Competição interna que coloca meta, prazo e torcida no seu treino. Quem entra sai diferente.</p>
+          </li>
+          <li class="mod" data-reveal>
+            <svg class="mod__icon" aria-hidden="true"><use href="#i-music" /></svg>
+            <p class="mod__num">04</p>
+            <h3 class="mod__title">Aulões e eventos</h3>
+            <p class="mod__text">Aulas especiais como a do Outubro Rosa, o Mister e os sorteios. Treinar aqui também é encontro.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ DIFERENCIAIS ============ -->
+    <section class="section section--light" id="diferenciais" aria-labelledby="dif-title">
+      <div class="container why">
+        <div class="why__head">
+          <p class="kicker" data-reveal>Por que a Fênix</p>
+          <h2 class="h2" id="dif-title" data-reveal>A academia mais completa da cidade.</h2>
+          <p class="why__lead" data-reveal>Não é só sobre aparelho. É sobre chegar cansado do trabalho e encontrar uma equipe que lembra o seu nome.</p>
+        </div>
+        <ul class="why__list">
+          <li class="why__item" data-reveal>
+            <svg aria-hidden="true"><use href="#i-dumbbell" /></svg>
+            <h3>Estrutura completa</h3>
+            <p>Musculação e funcional no mesmo lugar, para montar a rotina que cabe na sua semana.</p>
+          </li>
+          <li class="why__item" data-reveal>
+            <svg aria-hidden="true"><use href="#i-people" /></svg>
+            <h3>Equipe presente</h3>
+            <p>Gente que corrige a postura, puxa a última repetição e ainda faz você rir no intervalo.</p>
+          </li>
+          <li class="why__item" data-reveal>
+            <svg aria-hidden="true"><use href="#i-flame" /></svg>
+            <h3>Motivo para voltar</h3>
+            <p>Desafios, aulões e o Mister dão meta ao treino e transformam alunos em turma.</p>
+          </li>
+          <li class="why__item" data-reveal>
+            <svg aria-hidden="true"><use href="#i-coin" /></svg>
+            <h3>Preço que cabe</h3>
+            <p>Mensalidade a partir de R$&nbsp;50 e desconto de acordo com a forma de pagamento.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PLANOS ============ -->
+    <section class="section section--plans" id="planos" aria-labelledby="plans-title">
+      <div class="container">
+        <header class="sec-head sec-head--center">
+          <p class="kicker" data-reveal>Planos</p>
+          <h2 class="h2" id="plans-title" data-reveal>Escolha a frequência.<br />O fogo é o mesmo.</h2>
+          <p class="sec-head__lead" data-reveal>Valores da mensalidade a partir de 1º de janeiro de 2027. O preço muda conforme a forma de pagamento.</p>
+        </header>
+
+        <div class="pay" role="radiogroup" aria-label="Forma de pagamento" data-reveal>
+          <button type="button" role="radio" aria-checked="false" data-pay="dinheiro">Dinheiro</button>
+          <button type="button" role="radio" aria-checked="true" data-pay="pix">Pix</button>
+          <button type="button" role="radio" aria-checked="false" data-pay="cartao">Cartão</button>
+          <span class="pay__thumb" aria-hidden="true"></span>
+        </div>
+
+        <div class="plans">
+          <article class="plan" data-reveal>
+            <p class="plan__tag">Para quem vem 3 dias</p>
+            <h3 class="plan__name">3 vezes na semana</h3>
+            <p class="plan__price" aria-live="polite"><small>R$</small><span data-price data-dinheiro="50" data-pix="53" data-cartao="55">53</span><small>,00<br />/mês</small></p>
+            <ul class="plan__list">
+              <li><svg aria-hidden="true"><use href="#i-check" /></svg>Três treinos por semana, nos dias que você escolher</li>
+              <li><svg aria-hidden="true"><use href="#i-check" /></svg>Musculação e funcional</li>
+              <li><svg aria-hidden="true"><use href="#i-check" /></svg>Participa dos desafios e eventos</li>
+            </ul>
+            <a class="btn btn--line" data-contact data-msg="Olá! Vim pelo site e quero o plano de 3 vezes na semana." href="#endereco"><span data-contact-label>Quero treinar</span> <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+          </article>
+
+          <article class="plan plan--hot" data-reveal>
+            <p class="plan__badge">Mais completo</p>
+            <p class="plan__tag">Para quem treina todo dia</p>
+            <h3 class="plan__name">Semana completa</h3>
+            <p class="plan__price" aria-live="polite"><small>R$</small><span data-price data-dinheiro="60" data-pix="63" data-cartao="65">63</span><small>,00<br />/mês</small></p>
+            <ul class="plan__list">
+              <li><svg aria-hidden="true"><use href="#i-check" /></svg>Acesso a semana inteira, o mês todo</li>
+              <li><svg aria-hidden="true"><use href="#i-check" /></svg>Musculação e funcional</li>
+              <li><svg aria-hidden="true"><use href="#i-check" /></svg>Participa dos desafios e eventos</li>
+            </ul>
+            <a class="btn btn--fire" data-contact data-msg="Olá! Vim pelo site e quero o plano semana completa." href="#endereco"><span data-contact-label>Quero treinar</span> <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+          </article>
+        </div>
+
+        <table class="price-table">
+          <caption>Tabela completa de mensalidades a partir de 1º de janeiro de 2027</caption>
+          <thead><tr><th scope="col">Plano</th><th scope="col">Dinheiro</th><th scope="col">Pix</th><th scope="col">Cartão</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Semana completa (mês todo)</th><td>R$ 60,00</td><td>R$ 63,00</td><td>R$ 65,00</td></tr>
+            <tr><th scope="row">3 vezes na semana</th><td>R$ 50,00</td><td>R$ 53,00</td><td>R$ 55,00</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============ COMUNIDADE / PROVAS SOCIAIS ============ -->
+    <section class="section section--light" id="comunidade" aria-labelledby="com-title">
+      <div class="container">
+        <header class="sec-head">
+          <p class="kicker" data-reveal>Comunidade</p>
+          <h2 class="h2" id="com-title" data-reveal>Quem treina aqui<br />vira turma.</h2>
+        </header>
+
+        <ul class="feats">
+          <li class="feat" data-reveal><svg aria-hidden="true"><use href="#i-trophy" /></svg><strong>Desafio Fênix</strong><span>metas com prazo e pódio</span></li>
+          <li class="feat" data-reveal><svg aria-hidden="true"><use href="#i-dumbbell" /></svg><strong>Mister</strong><span>o palco de quem evoluiu</span></li>
+          <li class="feat" data-reveal><svg aria-hidden="true"><use href="#i-gift" /></svg><strong>Sorteios</strong><span>prêmios para alunos</span></li>
+          <li class="feat" data-reveal><svg aria-hidden="true"><use href="#i-people" /></svg><strong>Parceiros</strong><span>marcas que apoiam a academia</span></li>
+        </ul>
+
+        <div class="gallery" data-gallery>
+          <figure class="shot shot--a" data-reveal><img data-src="assets/fotos/musculacao.jpg" alt="Sala de musculação da Fênix Academia" /><figcaption>Musculação</figcaption></figure>
+          <figure class="shot shot--b" data-reveal><img data-src="assets/fotos/funcional.jpg" alt="Aula de funcional na Fênix Academia" /><figcaption>Funcional</figcaption></figure>
+          <figure class="shot shot--c" data-reveal><img data-src="assets/fotos/desafio.jpg" alt="Alunos no Desafio Fênix" /><figcaption>Desafio Fênix</figcaption></figure>
+          <figure class="shot shot--d" data-reveal><img data-src="assets/fotos/aulao.jpg" alt="Aulão do Outubro Rosa na Fênix Academia" /><figcaption>Aulões</figcaption></figure>
+        </div>
+
+        <p class="demo-note">Depoimentos ilustrativos, aguardando os relatos reais dos alunos.</p>
+        <div class="quotes">
+          <blockquote class="quote" data-reveal>
+            <p>“Comecei sem saber usar um aparelho. A equipe me acompanhou desde o primeiro dia e hoje não fico uma semana sem treinar.”</p>
+            <footer>Aluna <span>semana completa</span></footer>
+          </blockquote>
+          <blockquote class="quote" data-reveal>
+            <p>“Entrei no Desafio Fênix achando que não ia terminar. Terminei, e a torcida da galera fez toda a diferença.”</p>
+            <footer>Aluno <span>3 vezes na semana</span></footer>
+          </blockquote>
+          <blockquote class="quote" data-reveal>
+            <p>“O ambiente é leve, todo mundo se conhece. É o tipo de academia que dá vontade de voltar no dia seguinte.”</p>
+            <footer>Aluna <span>semana completa</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="duvidas" aria-labelledby="faq-title">
+      <div class="container faq">
+        <header class="faq__head">
+          <p class="kicker" data-reveal>Dúvidas</p>
+          <h2 class="h2" id="faq-title" data-reveal>Antes do<br />primeiro treino.</h2>
+          <p class="faq__lead" data-reveal>Ficou alguma pergunta? Chame a equipe no <a data-ig href="https://www.instagram.com/academiafenix_ce/" target="_blank" rel="noopener">Instagram</a>.</p>
+        </header>
+        <div class="faq__list">
+          <details class="qa" data-reveal>
+            <summary>Nunca treinei. Posso começar?<svg aria-hidden="true"><use href="#i-plus" /></svg></summary>
+            <div class="qa__a"><p>Pode e deve. Avise a equipe que é o seu primeiro treino para receber orientação nos aparelhos e começar com cargas seguras.</p></div>
+          </details>
+          <details class="qa" data-reveal>
+            <summary>Qual a diferença entre os planos?<svg aria-hidden="true"><use href="#i-plus" /></svg></summary>
+            <div class="qa__a"><p>A semana completa libera o acesso todos os dias, o mês inteiro. O plano de 3 vezes na semana é para quem treina em três dias e quer pagar menos.</p></div>
+          </details>
+          <details class="qa" data-reveal>
+            <summary>Quais formas de pagamento vocês aceitam?<svg aria-hidden="true"><use href="#i-plus" /></svg></summary>
+            <div class="qa__a"><p>Dinheiro, Pix e cartão. O dinheiro tem o menor valor, o Pix vem em seguida e o cartão tem o valor cheio.</p></div>
+          </details>
+          <details class="qa" data-reveal>
+            <summary>Desde quando valem esses preços?<svg aria-hidden="true"><use href="#i-plus" /></svg></summary>
+            <div class="qa__a"><p>A tabela desta página vale a partir de 1º de janeiro de 2027.</p></div>
+          </details>
+          <details class="qa" data-reveal>
+            <summary>Qual o horário de funcionamento?<svg aria-hidden="true"><use href="#i-plus" /></svg></summary>
+            <div class="qa__a"><p data-hours-answer>Os horários de cada dia são passados pela equipe. Mande uma mensagem no Instagram e confirme antes de vir.</p></div>
+          </details>
+          <details class="qa" data-reveal>
+            <summary>Como participo do Desafio Fênix?<svg aria-hidden="true"><use href="#i-plus" /></svg></summary>
+            <div class="qa__a"><p>As edições são anunciadas no Instagram da academia, com regras e prazo de inscrição. Fique de olho nos destaques.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA FINAL + ENDEREÇO ============ -->
+    <section class="section section--cta" id="endereco" aria-labelledby="cta-title">
+      <div class="container cta">
+        <div class="cta__copy">
+          <p class="kicker" data-reveal>Endereço</p>
+          <h2 class="cta__title" id="cta-title" data-reveal>Foque, treine,<br /><em>supere.</em></h2>
+          <p class="cta__lead" data-reveal>O próximo treino pode ser o primeiro. Passe na academia ou chame a equipe antes de vir.</p>
+          <ul class="cta__info" data-reveal>
+            <li><svg aria-hidden="true"><use href="#i-pin" /></svg><span><strong>Rua 27 de Dezembro, 520</strong><br />Hidrolândia, CE · 62270-000</span></li>
+            <li><svg aria-hidden="true"><use href="#i-clock" /></svg><span data-hours>Horários: confirme com a equipe pelo Instagram</span></li>
+          </ul>
+          <div class="cta__btns" data-reveal>
+            <a class="btn btn--fire" data-wa href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa" /></svg> Chamar no WhatsApp</a>
+            <a class="btn btn--fire" data-dm href="https://ig.me/m/academiafenix_ce" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-dm" /></svg> Mandar mensagem</a>
+            <a class="btn btn--ghost" data-maps href="https://www.google.com/maps/search/?api=1&amp;query=Rua%2027%20de%20Dezembro%2C%20520%2C%20Hidrol%C3%A2ndia%20-%20CE%2C%2062270-000" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin" /></svg> Abrir no Maps</a>
+          </div>
+        </div>
+        <div class="map" data-reveal>
+          <iframe data-map-src="https://www.google.com/maps?q=Rua%2027%20de%20Dezembro%2C%20520%2C%20Hidrol%C3%A2ndia%20-%20CE%2C%2062270-000&amp;output=embed" title="Mapa com a localização da Fênix Academia em Hidrolândia, CE" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <a class="map__fallback" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%2027%20de%20Dezembro%2C%20520%2C%20Hidrol%C3%A2ndia%20-%20CE%2C%2062270-000" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-pin" /></svg>
+            <span>Ver no mapa</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="assets/logo.svg" alt="Fênix Academia" width="210" height="83" loading="lazy" />
+        <p class="footer__tag">Transforme o suor em conquistas.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Rodapé">
+        <a href="#modalidades">Modalidades</a>
+        <a href="#planos">Planos</a>
+        <a href="#comunidade">Comunidade</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <div class="footer__contact">
+        <p>Rua 27 de Dezembro, 520<br />Hidrolândia, CE · 62270-000</p>
+        <a class="footer__ig" data-ig href="https://www.instagram.com/academiafenix_ce/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig" /></svg>@academiafenix_ce</a>
+      </div>
+    </div>
+    <div class="container footer__legal">
+      <p>© <span id="year">2026</span> Fênix Academia. Todos os direitos reservados.</p>
+      <a class="credit" href="https://wesleymsqt.github.io/my-portfolio/" target="_blank" rel="noopener">Designed &amp; developed by <svg class="credit__logo" viewBox="3 -52 160 55" role="img" aria-label="wm"><path fill="currentColor" d="M18.6 0.9 17.7 0.1Q16.7 -10.7 15.7 -20Q14.6 -29.3 13.5 -38Q13.3 -40.1 12.7 -40.8Q12 -41.5 11 -41.5Q10 -41.5 8.7 -40.7Q7.4 -39.8 6 -38.4L4.8 -39.6Q8.3 -44.6 11.7 -47.1Q15 -49.6 18.4 -49.6Q22.2 -49.6 24.1 -47.5Q25.9 -45.4 26.2 -40.8Q26.8 -34.4 27.4 -26.5Q27.9 -18.7 28.3 -11Q32.9 -19.4 37.5 -28.6Q42.1 -37.9 46.9 -47.6H53Q53.4 -44.7 53.9 -39.8Q54.4 -34.9 54.9 -29.2Q55.3 -23.5 55.8 -18.1Q56.3 -12.6 56.7 -8.6Q60.2 -13.1 63 -16.8Q65.7 -20.5 68.5 -25.1Q70.1 -27.7 70.6 -30.3Q71.1 -32.9 70.1 -35.4L68.4 -39.8Q66.9 -43.9 68.8 -46.9Q70.6 -49.9 73.9 -49.9Q77.1 -49.9 78.7 -47.9Q80.2 -45.8 80.2 -42.6Q80.2 -40.3 79.2 -37.7Q78.1 -35 75.4 -30.2Q71.6 -23.5 65.6 -15.6Q59.6 -7.7 52.1 0.2L46.2 0.9L45.3 0.1Q44.5 -7.7 43.8 -15.1Q43 -22.5 41.9 -31.4Q38.2 -23.6 33.8 -15.2Q29.3 -6.9 24.9 0.2ZM87.6 0 75.4 0.7 74.6 0 82.3 -36.8Q83.2 -40.8 79.5 -42.3L77.7 -43.2L77.9 -44.2L96.5 -49.7L97.4 -48.8L95.3 -38Q100.4 -43.3 105.7 -46.5Q111 -49.6 115.6 -49.6Q118.8 -49.6 120.9 -47.7Q123 -45.7 123 -41.6Q123 -40.7 122.9 -39.8Q122.8 -38.9 122.7 -37.9Q127.7 -43.3 132.8 -46.5Q138 -49.6 142.7 -49.6Q145.9 -49.6 147.9 -47.7Q150 -45.7 150 -41.6Q150 -39.5 149.6 -37.2Q149.2 -35 148.6 -32.6L143.4 -11.2Q143 -9.6 142.7 -8.5Q142.4 -7.4 142.4 -6.6Q142.4 -4.5 144.1 -4.5Q145.6 -4.5 147.5 -5.8Q149.3 -7 151.5 -9.2L152.5 -8.2Q151.1 -6 148.8 -3.8Q146.5 -1.5 143.4 0Q140.4 1.5 136.6 1.5Q133.3 1.5 131.5 -0.1Q129.7 -1.6 129.7 -4.4Q129.7 -6.5 130.2 -8.8Q130.7 -11 131.4 -13.4L135.5 -30.3Q136.1 -32.9 136.6 -35.1Q137 -37.3 137 -38.7Q137 -42.2 133.8 -42.2Q129.2 -42.2 122.2 -35.3Q122.1 -35.1 122 -34.9Q122 -34.6 122 -34.3L119.2 -21.3Q118.1 -16 117.1 -10.7Q116.1 -5.4 115 0L102.9 0.7L102.1 0L108.8 -31.7Q109.2 -33.7 109.5 -35.5Q109.8 -37.2 109.8 -38.5Q109.8 -41.8 106.8 -41.8Q101.7 -41.8 94.8 -35.3L91.7 -21.3Q90.6 -16 89.6 -10.7Q88.6 -5.4 87.6 0Z"/><circle cx="152" cy="-5.5" r="7" fill="#ff6a1a"/></svg></a>
+    </div>
+  </footer>
+
+  <a class="float-btn is-hidden" data-float href="https://ig.me/m/academiafenix_ce" target="_blank" rel="noopener" aria-label="Mandar mensagem para a Fênix Academia no Instagram">
+    <svg aria-hidden="true"><use href="#i-dm" /></svg>
+  </a>
+</body>
+</html>
